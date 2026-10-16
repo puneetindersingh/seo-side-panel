@@ -23,7 +23,8 @@ is usually not the same thing.
 
 ## Install
 
-Coming to the Chrome Web Store. The link goes here once the listing is live.
+**[Add SEO Side Panel to Chrome](https://chromewebstore.google.com/detail/seo-side-panel/npjfeaapfebfgkmcbikigoigojfhcbho)**, free on the Chrome Web Store.
+
 Chrome 114 or newer, because the side panel API landed in 114.
 
 ## What it checks
@@ -158,3 +159,5 @@ This repository holds the privacy policy, the screenshots and this page. The
 extension's source is not published here.
 
 Built by Puneet Singh. Questions and feedback: send a message on LinkedIn.
+
+More free SEO tools from the same maker, including a self-hosted SEO crawler and a WordPress plugin: **[puneetindersingh.github.io](https://puneetindersingh.github.io/)**

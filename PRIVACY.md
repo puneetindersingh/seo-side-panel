@@ -1,6 +1,6 @@
 # Privacy Policy, SEO Side Panel
 
-**Last updated: 24 September 2026**
+**Last updated: 24 December 2026**
 
 SEO Side Panel does not collect, store, transmit or sell any personal data. There is
 no account, no API key, no analytics and no server belonging to this project.
@@ -21,6 +21,9 @@ you are already visiting:
 - `/robots.txt`
 - `/llms.txt` and `/llms-full.txt`
 - the XML sitemap named in robots.txt, to check whether the current URL is listed
+- the home page of the www or bare version of the address (example.com for
+  www.example.com, or the other way round), to see whether it redirects to the
+  one you are on. Only the status code and the final URL are kept.
 
 If you tick the crawler probe checkbox, it repeats the page request two or three
 more times with GPTBot, ClaudeBot and PerplexityBot user agent strings, to show
@@ -46,6 +49,19 @@ Show, on the Headings, Links and Images tabs, scrolls the page to that element a
 lays a yellow outline over it for about three seconds. The outline is a separate
 element drawn on top. The site's own content and styles are not changed, nothing
 is requested, and the outline removes itself.
+
+## What happens when you press Outline on page
+
+Outline on page, on the same three tabs, draws an outline over every item in the
+list you are looking at. The outlines sit in one element of their own on top of the
+page and stay until you press Clear, on the page or in the panel, or reload. The
+site's own content and styles are not changed, and nothing is requested.
+
+## Load times and the Google preview
+
+Load times are read from the timings your browser already keeps for the page.
+Nothing is requested, and they are not sent anywhere. Wording you type into the
+Google preview stays in memory and is discarded when you leave the page.
 
 ## What happens when you press Export CSV or Copy
 

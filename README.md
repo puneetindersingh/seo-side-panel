@@ -75,6 +75,18 @@ those crawlers away.
 scrolls the page to that element and outlines it, which a popup cannot do because
 a popup closes the moment you click the page. The panel stays open beside it.
 
+Outline on page does it for a whole list at once: every nofollow link, every image
+with no alt text, whatever the filter is showing. The outlines follow the page as it
+scrolls and stay until they are cleared.
+
+**Google preview.** The title and description cut where Google cuts them on a
+desktop, measured in pixels. Type a different wording into it and the preview and the
+pixel count follow, before anything is changed on the site.
+
+**Load times.** Largest paint, layout shift, first paint and server response for this
+visit, with the largest thing drawn named. One visit on one computer is not field
+data, so the panel says that and never counts it as a finding.
+
 **Copy and export.** Copy any field on the Summary with one click, copy the heading
 outline, copy the whole report, or export Links, Images and Headings as CSV. The
 export follows the filter on screen, and cells are made safe for a spreadsheet, so
@@ -117,7 +129,6 @@ site you are looking at. The full policy is in [PRIVACY.md](PRIVACY.md).
 | `sidePanel` | the panel is the whole interface |
 | `scripting` | runs the reader inside the tab to take a snapshot |
 | `tabs` | knows which tab you are on and when you navigate |
-| `storage` | remembers which tab of the panel you had open |
 | `activeTab` | reads the tab you opened the panel on, with no standing access to anything |
 | `declarativeNetRequestWithHostAccess` | sets a crawler user agent on the optional probe request |
 | `<all_urls>`, **optional** | only if you allow it: reading other tabs as you move between them, fetching robots.txt, and checking links that point to other domains |
